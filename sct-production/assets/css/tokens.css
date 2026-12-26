@@ -1,0 +1,23 @@
+:root {
+  --sct-bg: #2E403A;
+  --sct-panel: #253431;
+  --sct-section-alt: #3E5148;
+  --sct-line: #52675B;
+  --sct-text: #F4F7F6;
+  --sct-muted: #B9C9BF;
+  --sct-stone: #D1CCB5;
+  --sct-azure: #58779A;
+  --sct-cta-text: #FFFFFF;
+  --sct-sage: #A4BFA7;
+  --sct-brand: #548B7B;
+  --sct-cta-hover: #496887;
+  --sct-card-hover: #2B3C37;
+  --sct-radius: 5px;
+  --sct-motion-fast: 180ms;
+  --sct-motion-indicator: 220ms;
+  --sct-motion-panel: 230ms;
+  --sct-dimming: .75;
+  --sct-font: Inter, Arial, sans-serif;
+  --sct-content-max: 1240px;
+  --sct-site-max: 1440px;
+}

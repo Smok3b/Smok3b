@@ -1,0 +1,102 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--sct-bg);
+  color: var(--sct-text);
+  font-family: var(--sct-font);
+}
+
+body.sct-site {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  background: var(--sct-bg);
+}
+
+.sct-skip {
+  position: absolute;
+  left: 12px;
+  top: -40px;
+  z-index: 100;
+  padding: 8px 12px;
+  background: var(--sct-panel);
+  color: var(--sct-text);
+  text-decoration: none;
+}
+
+.sct-skip:focus {
+  top: 12px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.sct-main {
+  flex: 1 0 auto;
+}
+
+.sct-wrap {
+  max-width: var(--sct-content-max);
+  margin-inline: auto;
+  padding-inline: 6%;
+}
+
+.sct-page-shell {
+  max-width: var(--sct-content-max);
+  margin: 0 auto;
+  padding: 42px 6%;
+}
+
+.sct-page-shell h1,
+.sct-page-shell h2 {
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.sct-page-shell p {
+  max-width: 650px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--sct-text);
+}
+
+.sct-site :is(a, button, input, textarea, select):focus-visible {
+  outline: 2px solid var(--sct-sage);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
