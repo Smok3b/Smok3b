@@ -1,0 +1,34 @@
+.sct-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 22px max(6%, calc((100% - 1090px) / 2));
+  font-size: 12px;
+  color: var(--sct-muted);
+  border-top: 1px solid var(--sct-line);
+  background: var(--sct-bg);
+}
+
+.sct-footer a {
+  color: var(--sct-muted);
+}
+
+.sct-footer-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .sct-footer a:hover {
+    color: var(--sct-text);
+  }
+}
+
+@media (max-width: 640px) {
+  .sct-footer {
+    padding: 22px 6%;
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "publications": [
+    {
+      "title": "Shipping a game that's already out there.",
+      "slug": null,
+      "slug_instruction": "Preserve existing Timberborn article slug; if absent choose a unique stable slug in existing WordPress conventions.",
+      "summary": "What does preparing for a full release look like when your game already has an established community?",
+      "category": "Production Stories",
+      "industry": "Games",
+      "cover_image": null,
+      "cover_instruction": "Reuse official approved local Timberborn Steam Header Capsule from portfolio; do not publish without rights checks.",
+      "content_file": "timberborn.md",
+      "takeaway_instruction": "Render final paragraph as existing manifesto/takeaway style, regular weight 400, without duplicating it.",
+      "publication_date": null,
+      "status": "draft",
+      "repository_url": null,
+      "video_url": null,
+      "demo_url": null
+    }
+  ]
+}

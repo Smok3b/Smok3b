@@ -1,0 +1,87 @@
+.sct-header {
+  background: var(--sct-panel);
+  min-height: 90px;
+}
+
+.sct-nav {
+  max-width: none;
+  margin: auto;
+  min-height: 90px;
+  padding: 20px max(6%, calc((100% - 1090px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.sct-logo-link {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.sct-logo {
+  width: 78px;
+  height: auto;
+  display: block;
+}
+
+.sct-navlinks,
+.sct-navlinks ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  color: var(--sct-muted);
+}
+
+.sct-navlinks a {
+  color: var(--sct-muted);
+  padding: 7px 0;
+}
+
+.sct-navlinks a[aria-current="page"],
+.sct-navlinks .current-menu-item > a,
+.sct-navlinks .current_page_item > a {
+  color: var(--sct-text);
+  border-bottom: 2px solid var(--sct-sage);
+}
+
+.sct-navlinks a:focus-visible {
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .sct-navlinks a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sct-header,
+  .sct-nav {
+    min-height: 65px;
+  }
+
+  .sct-nav {
+    padding: 16px 6%;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .sct-logo {
+    width: 60px;
+  }
+
+  .sct-navlinks,
+  .sct-navlinks ul {
+    font-size: 11px;
+    gap: 10px;
+  }
+}
